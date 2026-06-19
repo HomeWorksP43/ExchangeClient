@@ -1,0 +1,14 @@
+/home/anton/RiderProjects/exchangeClient/exchangeClient/bin/Debug/net10.0/exchangeClient
+/home/anton/RiderProjects/exchangeClient/exchangeClient/bin/Debug/net10.0/exchangeClient.deps.json
+/home/anton/RiderProjects/exchangeClient/exchangeClient/bin/Debug/net10.0/exchangeClient.runtimeconfig.json
+/home/anton/RiderProjects/exchangeClient/exchangeClient/bin/Debug/net10.0/exchangeClient.dll
+/home/anton/RiderProjects/exchangeClient/exchangeClient/bin/Debug/net10.0/exchangeClient.pdb
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/exchangeClient.GeneratedMSBuildEditorConfig.editorconfig
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/exchangeClient.AssemblyInfoInputs.cache
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/exchangeClient.AssemblyInfo.cs
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/exchangeClient.csproj.CoreCompileInputs.cache
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/exchangeClient.dll
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/refint/exchangeClient.dll
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/exchangeClient.pdb
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/exchangeClient.genruntimeconfig.cache
+/home/anton/RiderProjects/exchangeClient/exchangeClient/obj/Debug/net10.0/ref/exchangeClient.dll
